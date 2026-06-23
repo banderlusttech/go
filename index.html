@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script>
+    var p = new URLSearchParams(window.location.search);
+    var file = p.get("file");
+    var vault = p.get("vault") || "SecondBrain";
+    if (file) {
+      window.location = "obsidian://open?vault=" + encodeURIComponent(vault) + "&file=" + encodeURIComponent(decodeURIComponent(file));
+    }
+  </script>
+</head>
+<body></body>
+</html>
